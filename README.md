@@ -11,7 +11,7 @@ such as when a note was created and when it was updated. There is also a search 
 as you enter characters in the search bar. 
 
 ## Features
-1.**AI Integration:** Uses OpenAi API for Note Summarization
+1. **AI Integration:** Uses OpenAi API for Note Summarization
 
 2. **Note Editor:** Create and Edit Notes with a modern and intuitive interface
   
