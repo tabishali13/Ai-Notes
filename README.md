@@ -12,9 +12,12 @@ as you enter characters in the search bar.
 
 ## Features
 1.**AI Integration:** Uses OpenAi API for Note Summarization
+
 2. **Note Editor:** Create and Edit Notes with a modern and intuitive interface
-3. **Authentication:** Create an account to securely sync and store notes using Supabase
-4. **Database Management:** Prisma ORM used for database operations
+  
+4. **Authentication:** Create an account to securely sync and store notes using Supabase
+   
+6. **Database Management:** Prisma ORM used for database operations
 
 ## Tech Stack
 1. **Framework:** NextJS
